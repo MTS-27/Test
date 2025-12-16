@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | CyberDev</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- PWA / iOS Support -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0a192f">
+    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/2092/2092663.png">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">&lt;CyberDev /&gt;</div>
+        <ul class="nav-links">
+            <li><a href="index.html">_home</a></li>
+            <li><a href="about.html" class="active">_about</a></li>
+            <li><a href="skills.html">_skills</a></li>
+            <li><a href="projects.html">_projects</a></li>
+            <li><a href="index.html#contact">_contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <section class="section" style="padding-top: 120px;">
+        <h2 class="section-title"><span class="hash">#</span> /var/log/about_me.log</h2>
+
+        <div class="about-content">
+            <div class="profile-card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <i class="fa-solid fa-user-secret fa-5x"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bio">
+                <p><span class="prompt">root@portfolio:~#</span> cat bio.txt</p>
+                <div class="terminal-output"
+                    style="border-left: 2px solid var(--accent-green); padding-left: 15px; margin: 10px 0;">
+                    <p>I am a cybersecurity enthusiast with a focus on offensive security and infrastructure hardening.
+                    </p>
+                    <p>My journey began with a curiosity for how systems break, which evolved into a career in securing
+                        them.</p>
+                    <br>
+                    <p>Current Status: <strong>Open to Work</strong></p>
+                    <p>Location: <strong>Cyberspace</strong></p>
+                </div>
+
+                <h3 style="margin-top: 30px; color: var(--accent-green);">Experience Timeline</h3>
+                <ul
+                    style="border-left: 1px solid var(--lightest-navy); margin-left: 10px; padding-left: 20px; list-style: none;">
+                    <li style="margin-bottom: 20px; position: relative;">
+                        <span
+                            style="position: absolute; left: -25px; top: 5px; width: 10px; height: 10px; background: var(--accent-green); border-radius: 50%;"></span>
+                        <h4 style="color: var(--text-primary);">Senior Security Analyst</h4>
+                        <p style="font-size: 0.8em; color: var(--accent-cyan);">2023 - Present</p>
+                        <p>Leading threat hunting operations and vulnerability assessments.</p>
+                    </li>
+                    <li style="margin-bottom: 20px; position: relative;">
+                        <span
+                            style="position: absolute; left: -25px; top: 5px; width: 10px; height: 10px; background: var(--text-secondary); border-radius: 50%;"></span>
+                        <h4 style="color: var(--text-primary);">Junior Pen Tester</h4>
+                        <p style="font-size: 0.8em; color: var(--accent-cyan);">2021 - 2023</p>
+                        <p>Conducted black-box penetration tests and social engineering campaigns.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Built with <i class="fa-solid fa-code"></i> & <i class="fa-solid fa-coffee"></i> by [Your Name].</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
